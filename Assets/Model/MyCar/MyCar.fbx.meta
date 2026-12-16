@@ -1,0 +1,406 @@
+fileFormatVersion: 2
+guid: d333ce0a82abc3344b76a8bb80e40f51
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_00
+    second: {fileID: 2100000, guid: 49de94cb0ef978f46876e237027c3838, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_01
+    second: {fileID: 2100000, guid: 2f6fec95845ab404eab470753ef24a22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_02
+    second: {fileID: 2100000, guid: 1af2c5abb5aba384e922600e7d818acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_03
+    second: {fileID: 2100000, guid: 57972b70767ed8b47a438ddfc44f01d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_04
+    second: {fileID: 2100000, guid: 9e164b7eefe3a3e44bcbd48fa12cbc5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_05
+    second: {fileID: 2100000, guid: 6270e5f65e883794181f240d580d69e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_06
+    second: {fileID: 2100000, guid: a64d40a78d22942479bb493d362a6b3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_07
+    second: {fileID: 2100000, guid: 45d29d40b7a86294e954d086042513c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_08
+    second: {fileID: 2100000, guid: 014400175b93cc846bf552445b37d167, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_09
+    second: {fileID: 2100000, guid: 5a878c8c11336a84ea099c418bd15636, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_10
+    second: {fileID: 2100000, guid: 9667cb3afd5a0cd43ad907172c409745, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_11
+    second: {fileID: 2100000, guid: bdf418eb73efce8499d06ad0be6e3a9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_12
+    second: {fileID: 2100000, guid: 5c18e81e9e617fc4db938e09850a3abd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_13
+    second: {fileID: 2100000, guid: f0d58cc1600dfa74fbf53b4b0158e309, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_14
+    second: {fileID: 2100000, guid: bcb6f9da938d625478fffe95efed86dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_15
+    second: {fileID: 2100000, guid: 9c64e5017ae668746acbb37a51783630, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_16
+    second: {fileID: 2100000, guid: db26391456440914cb09524a4454c648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_17
+    second: {fileID: 2100000, guid: 0282b564f4599174f90bd870a3e124da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_18
+    second: {fileID: 2100000, guid: 0c1c622a35ce8684cb699f6699f0dff8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_19
+    second: {fileID: 2100000, guid: 180b4750ba629904f8e1b027fd427a5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_20
+    second: {fileID: 2100000, guid: 5c33db35f743bff489fd40fe9d94f653, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_21
+    second: {fileID: 2100000, guid: 7dfa8bbe6bed6844180bf1498bef5748, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_22
+    second: {fileID: 2100000, guid: 7a74bc5a555307648b4a12bac163b3e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_23
+    second: {fileID: 2100000, guid: f5ca5862c0e358c45871e0fe82357dd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_24
+    second: {fileID: 2100000, guid: 9fe56ae94ecad1448ad59c275dd3e2fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_25
+    second: {fileID: 2100000, guid: f8ade54ca689c01409758f868bb89544, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_26
+    second: {fileID: 2100000, guid: 9a956cd1f7bee544ba13e2f9d518bf06, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_27
+    second: {fileID: 2100000, guid: fb703c80fbe16944f91641e550ddb874, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_28
+    second: {fileID: 2100000, guid: eee3c8c40d2181e4dbe2193da38a413f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_29
+    second: {fileID: 2100000, guid: 6561ac5033405d140abfedf3e97e5f33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_30
+    second: {fileID: 2100000, guid: ce638dccc9d4b7f45bc6f42227fe32e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_31
+    second: {fileID: 2100000, guid: a01a0a1fc671e354d8f07bb310988f4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_32
+    second: {fileID: 2100000, guid: d9fad50a6c21f7241833d394ddb89ee2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_33
+    second: {fileID: 2100000, guid: 0abc2651b61cdaf42822a57ecfd1566c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_34
+    second: {fileID: 2100000, guid: 055021fcfb6ea3e479db21222c99c77e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_35
+    second: {fileID: 2100000, guid: f496300e30c1f6147939b29ae9576f44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_36
+    second: {fileID: 2100000, guid: 123d2b2197bbbe94ab01beccf978b061, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_37
+    second: {fileID: 2100000, guid: c7a1cdae8740af64582d2165cf605e67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_38
+    second: {fileID: 2100000, guid: ca40bf847e054fc4fa27a21ca5487385, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_39
+    second: {fileID: 2100000, guid: 9d9ffa34c2bb27a4ba51727ef87b4e86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_40
+    second: {fileID: 2100000, guid: 000cfd6b8c6bd5a49a44bbf3e699bdc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_41
+    second: {fileID: 2100000, guid: 3375b8b7ffc092a40860b2483ca5318d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_42
+    second: {fileID: 2100000, guid: 6ab9df09451af77479101138b6ce61b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_43
+    second: {fileID: 2100000, guid: a3bbcb375d5c40e48b8cabc6523570db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_44
+    second: {fileID: 2100000, guid: 30a1d67da216bfe40aea4e8f2624578a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_45
+    second: {fileID: 2100000, guid: d326563382889a94491e97c5ee46fbb1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_46
+    second: {fileID: 2100000, guid: d53aef0e419420a49a9e68ca041b536b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_47
+    second: {fileID: 2100000, guid: 7eee99ce84938b74ba5a1c02fd029c7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_48
+    second: {fileID: 2100000, guid: e49cf4dccfe953f429253ddef6fa9162, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_49
+    second: {fileID: 2100000, guid: 642358bc75b554a40b53d4ac47e6e260, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_50
+    second: {fileID: 2100000, guid: 0262ab332b70c444580486c9f09f3325, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_51
+    second: {fileID: 2100000, guid: 4a89084794196f94bb6efd2dab2a690b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_52
+    second: {fileID: 2100000, guid: e201c464970773a448c5d07d880e871c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_53
+    second: {fileID: 2100000, guid: eb6907b0d98a7884aa5f1cc83337c980, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_54
+    second: {fileID: 2100000, guid: ba13613ca0f17cc438561aff81f71ae8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_55
+    second: {fileID: 2100000, guid: dde85044fdc0d9440b4976e368da8d73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_56
+    second: {fileID: 2100000, guid: 766be46868f15b6468e30c30667ef03f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_57
+    second: {fileID: 2100000, guid: d78a799dc4142604485873de98862834, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_58
+    second: {fileID: 2100000, guid: 402a19bdb263caf4998937e87cd0aa24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MyCar_Part_59
+    second: {fileID: 2100000, guid: 3a817f3724f940447a32d44f61ba9c8f, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

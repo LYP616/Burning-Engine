@@ -1,0 +1,676 @@
+尾流线圈	Slipstream Coil
+在前车后 1–3 个车长连续跟车 2 秒，获得 1 次氮气。冷却 5 秒。	Draft 1–3 car lengths behind another car for 2 s to gain 1 nitro charge. 5 s cooldown.
+漂移发电机	Drift Generator
+连续漂移至少 0.6 秒并正常出弯，加速提高 15%，持续 1 秒。冷却 3 秒。	Exit a drift lasting at least 0.6 s to gain 15% acceleration for 1 s. 3 s cooldown.
+轻量底盘件	Lightweight Kit
+加速提高 10%，车身质量降低 15%。	Acceleration +10%, mass −15%.
+重型保险杠	Heavy Bumper
+受到的碰撞推力降低 20%，最高速度降低 3%。	Incoming impact −20%, top speed −3%.
+节能控制器	Efficiency Controller
+氮气持续时间延长 25%，氮气速度增益降低 5 个百分点。	Nitro duration +25%, boost speed bonus −5 percentage points.
+快拆套件	Quick-release Kit
+停车施工缩短 1 秒，最低停留 0.5 秒。进出站引导时间保持原值。	Pit service is 1 s shorter, with a 0.5 s minimum. Entry and exit times are unchanged.
+前方维修区	Pit lane ahead
+倒计时 2.0 秒	Time left 2.0 s
+1  ·  默认卡	1  ·  Default
+2  ·  备选卡	2  ·  Alternate
+选择备选换装	Select alternate package
+准备发车	Get ready
+选择默认卢装	Select default package
+配件名称 / 图标	Part name / icon
+01/03 圈	Lap 01/03
+两张换装卡、默认选项和选择倒计时	Two packages, a default choice, and a selection timer
+进站 / 选择配件	Pit lane / Select a part
+选项 01	Option 01
+选项 02	Option 02
+选择状态	Selection status
+选择配件 01	Select part 01
+选择配件 02	Select part 02
+性能变化	Performance changes
+按 E 进站	Press E to pit
+默认选项：选项 01	Default: Option 01
+请在倒计时结束前选择    00:10	Choose before the timer ends    00:10
+鎏金	Gold
+拖动赛车可环绕检视	Drag to rotate the car
+经典红	Classic Red
+前往改装	Go to tuning
+新获得	New
+接触争位 · 质量 +25%，加速 −8%，转向响应 −5%	Contact racing · Mass +25%, acceleration −8%, steering −5%
+我的仓库	Inventory
+出弯与漂移 · 加速 +12%，抓地 +5%，质量 −20%	Drifting · Acceleration +12%, grip +5%, mass −20%
+赤焰 01  ·  经典红	Crimson 01  ·  Classic Red
+底盘图鉴	Chassis collection
+涂装	Paint
+装备涂装	Equip paint
+薄荷绿	Mint Green
+冰蓝	Ice Blue
+主音量与比赛 HUD 缩放	Volume and race HUD scale
+下一项	Next
+确定	OK
+资金  100	Funds  100
+配件卡	Part cards
+改装商店	Upgrade Shop
+下一赛道	Next track
+备选换装  ›  冲刺电池	Alternate package  ›  Sprint Battery
+干燥路面	Dry track
+Alder · 常规环道	Alder · Standard Circuit
+默认换装  ›  抓地轮组	Default package  ›  Grip Wheels
+车库	GARAGE
+当前底盘	Current chassis
+开始比赛	Start race
+赛前准备	Race Prep
+当前换装   无	Current package   None
+疾影	Shadow
+获得积分	Points earned
+资金总额	Total funds
+获得资金	Funds earned
+本场排名	Race position
+第 2 名	P2
+比赛用时	Race time
+查看赛季结果	View series results
+名次变化	Positions gained
+积分 / 资金	Points / Funds
+短赛季 · 第 1 / 3 场	Short Series · Race 1 / 3
+下一场	Next race
+打开改装商店	Open Upgrade Shop
+比赛结算 / 商店	Race Results / Shop
+玩家	Player
+— 分	— pts
+轻型底盘	Lightweight chassis
+三场短赛季已结算	Three-race series complete
+本轮完赛	Races finished
+赛季结果	Series Results
+0 / 3 场	0 / 3 races
+待解锁	Locked
+名次	Pos.
+最终排名	Final standings
+解锁进度	Unlock progress
+旋风	Cyclone
+车手	Driver
+重新开始	Restart
+积分	Points
+闪电	Lightning
+返回大厅	Back to lobby
+重型底盘	Heavy chassis
+选择换装卡	Select package
+设置	Settings
+语言	Language
+参赛昵称	Driver name
+漂移	Drift
+转向	Steer
+空格	Space
+比赛 HUD 预览	Race HUD preview
+PC 键位	PC controls
+圈数  1 / 3	Lap  1 / 3
+恢复	Reset
+恢复默认	Reset defaults
+按住 W 加速	Hold W to accelerate
+自动油门	Auto throttle
+入口进站	Enter pits
+取消	Cancel
+恢复默认设置？	Restore default settings?
+氮气	Boost
+切换本场自动油门	Toggle auto throttle for this race
+音效音量	SFX volume
+给油时使用氮气	Use boost while accelerating
+刹车	Brake
+主音量 100%　·　自动油门关	Music and SFX 100% · Auto throttle off
+关	Off
+开	On
+暂停 / 继续比赛，或返回大厅	Pause / resume, or return to the lobby
+音乐音量	Music volume
+长按 0.75 秒复位	Hold for 0.75 s to reset
+玩家（默认）	Player (default)
+操控 75	Handling 75
+耐久 70	Durability 70
+通知	Notices
+仓库	Inventory
+玩家 <color=#FFCB4F>Lv.01</color>	Player <color=#FFCB4F>Lv.01</color>
+短赛季	Short Series
+社交	Social
+累计完赛 0　底盘 1/3	Races 0\nChassis 1/3
+单场	Single Race
+每日奖励	DAILY
+邮件	Mail
+MyCar · 经典红	MyCar · Classic Red
+改装	Tuning
+商店	SHOP
+速度 80	Speed 80
+今日成功启动氮气 2 次	Use boost twice today
+未完成	Incomplete
+本轮进度	Series progress
+距离刷新	Resets in
+进站换装	Pit swap
+氮气冲刺	Boost Burst
+100 金币	100 coins
+今日完成 1 场比赛	Finish one race today
+今日以前 3 名完赛一次	Finish in the top three once today
+本轮三场比赛全部完赛	Finish all three races in this series
+今日最佳	Best today
+1 钻石	1 gem
+20 金币	20 coins
+登上领奖台	Podium Finish
+每日完赛	Daily Finish
+本轮进站并完成一次换装	Complete a pit swap this series
+本轮至少一次以前 3 名完赛	Finish in the top three this series
+跑完全程	Go the Distance
+50 金币	50 coins
+30 金币	30 coins
+槽位 2	Slot 2
+改装件目录	Parts Catalogue
+赛季资金	Series funds
+槽位 1	Slot 1
+配件对比	Part comparison
+加速	Acceleration
+默认卡	Default card
+装配	Loadout
+重型	Heavy
+冲刺电池	Sprint Battery
+备选卡	Alternate card
+通用搭配 · 全部基础属性 100%	All-rounder · All base stats 100%
+防撞外壳	Armored Shell
+底盘	Chassis
+开始短赛季	Start Short Series
+替换槽 2	Replace slot 2
+替换槽 3	Replace slot 3
+确认底盘	Confirm chassis
+车库预览	Garage preview
+抓地轮组	Grip Wheels
+均衡	Balanced
+维修换装槽	Pit package slot
+继续比赛	Resume race
+替换槽 1	Replace slot 1
+赛车改装	Car Tuning
+质量	Mass
+60 资金	60 funds
+槽位 3	Slot 3
+轻型	Lightweight
+赛季改装商店	Series Upgrade Shop
+减轻碰撞推力	Reduce impact
+购买并装配	Buy and fit
+跳过并发车	Skip and race
+加速提高 · 质量降低	Faster acceleration · Less mass
+赛季资金　100	Series funds 100
+槽位 2　空闲	Slot 2 · Empty
+槽位 3　空闲	Slot 3 · Empty
+改装槽位	Upgrade slots
+出弯加速	Corner exit boost
+槽位 1　空闲	Slot 1 · Empty
+选择配件	Select part
+购买后余额 20	Balance after purchase 20
+缩短维修停留	Shorter pit service
+维修换装槽 · 入站后安装	Pit package slot · Installed at pit stop
+降低氮气消耗	Reduce boost use
+跟车蓄氮	Draft to recharge boost
+{0:00}/{1:00} 圈	Lap {0:00}/{1:00}
+已完赛 P{0} · 等待其余车辆 {1}/{2}	Finished P{0} · Waiting for drivers {1}/{2}
+已暂停 · {0} 继续结算	Paused · {0} to resume results
+已暂停 · {0} 继续 / Q 返回大厅	Paused · {0} to resume / Q for lobby
+无	None
+换装 · {0}	Pit swap · {0}
+（未更换）	 (unchanged)
+{0} · {1} {2:+0.0;-0.0;0.0} 秒	{0} · {1} {2:+0.0;-0.0;0.0} s
+实测损失	Measured loss
+估算损失	Estimated loss
+{0} · 进出站用时 {1:0.0} 秒	{0} · Pit lane time {1:0.0} s
+按 1 / 2 或点击选卡 · 剩余 {0} 圈 · 每场限一次	Press 1 / 2 or click a card · Laps left {0} · One stop per race
+超时默认 1 · {0}　|　已装备 · {1}	Default 1 · {0}  |  Equipped · {1}
+（当前已装）	 (equipped)
+抓地	Grip
+极速	Top speed
+氮气速度加成	Boost speed bonus
+氮气持续时间	Nitro duration
+碰撞推力	Impact force
+维持当前性能	No change to current stats
+不会重复叠加	Does not stack
+施工完成后生效	Applies after service
+已暂停 · {0} 继续	Paused · {0} to resume
+倒计时  {0:0.0} 秒	Time left  {0:0.0} s
+已预约 · 请靠内侧 · E 取消	Pit requested · Move inside · E to cancel
+已预约进站 · E 取消	Pit requested · E to cancel
+<color=#FFDA6A>E 进站</color>	<color=#FFDA6A>E to pit</color>
+E 预约进站 · 请靠内侧	E to request pit · Move inside
+E 预约进站	E to request pit
+{0}\n剩余 {1} 圈 · 预计损失 {2:0.0} 秒	{0}\nLaps left: {1} · Est. loss: {2:0.0} s
+{0}\n剩余 {1} 圈 · 预计损失 {2:0.0} 秒（不含并线等待）	{0}\nLaps left: {1} · Est. loss: {2:0.0} s (excl. merge wait)
+已停稳 · 等待选卡	Stopped · Choose a package
+进站减速 · 选择换装包	Entering pits · Choose a package
+停车施工 · {0:0.0} 秒	Pit service · {0:0.0} s
+等待安全并线	Waiting for a gap
+等待安全并线 · {0:0.0} 秒	Waiting for a safe gap · {0:0.0} s
+ · 并线等待 {0:0.0} 秒	 · Merge wait {0:0.0} s
+正在出站	Exiting pits
+超时 · 已选默认	Time up · Default selected
+已选换装 · 进站减速	Package selected · Entering pits
+玩家 <color=#FFCB4F>Lv.{0:00}</color>	Player <color=#FFCB4F>Lv.{0:00}</color>
+累计完赛 {0}　底盘 {1}/3	Races {0}\nChassis {1}/3
+已装备	Equipped
+可装备	Available
+未解锁	Locked
+默认解锁	Unlocked by default
+已解锁	Unlocked
+完赛解锁  {0}/{1}	Races to unlock  {0}/{1}
+当前暂无解锁途径	Not currently unlockable
+槽位 {0}　	Slot {0} ·\s
+空闲	Empty
+已装配	Equipped
+赛季资金　{0}	Series funds  {0}
+维修换装槽 · 入站后安装\n默认：{0}　备选：{1}	Pit package slot · Installed at pit stop\nDefault: {0} · Alternate: {1}
+维修换装槽 · 每场可进站换装一次	Pit package slot · One swap per race
+跟车机会较多，尾流蓄氮有利于直线冲刺。	Draft to recharge boost for the straights.
+湿地抓地较低，留意弯中的车辆接触。	Grip is lower in the wet. Watch for contact in corners.
+常规环道，兼顾弯道加速和直线速度。	A balanced circuit with corners and straights.
+下一场　{0}\n{1}	Next race: {0}\n{1}
+直接发车	Start race
+新件 {0} − 回收 {1} = 实付 {2}\n	New part {0} − Trade-in {1} = Total {2}\n
+还差 {0} {1}	Need {0} more {1}
+金币	Coins
+购买后余额 {0}	Balance after purchase: {0}
+已装配{0} · 本店购买机会已用完	Equipped {0} · Purchase used for this shop
+已装配该配件	This part is already equipped
+槽位已满，请选择要替换的旧件	Slots full. Choose a part to replace.
+确认替换并装配	Confirm replacement
+第 {0}/{1} 场准备   ·   {2}	Race {0}/{1} prep · {2}
+赛季资金   {0}	Series funds   {0}
+新赛季起始资金   100	Starting series funds   100
+\n完赛 {0} 场解锁	\nFinish {0} races to unlock
+\n已选用	\nSelected
+槽位 {0}    	Slot {0}\s\s\s\s
+ · 本场	 · This race
+本轮底盘已锁定	Chassis locked for this series
+首场准备时可确认	Choose before race one
+维修换装槽   ·   	Pit package slot   ·\s\s\s
+已安装 	Equipped\s
+默认卡   	Default\s\s\s
+备选卡   	Alternate\s\s\s
+前往本场商店	Open this race's shop
+ 资金	 funds
+。进站施工完成后生效。	. Applies after pit service.
+  请选择要替换的槽位。	  Choose a slot to replace.
+最高速度	Top speed
+转向响应	Steering response
+氮气消耗	Boost consumption
+停车施工    {0:0.#} 秒 → {1:0.#} 秒	Pit service    {0:0.#} s → {1:0.#} s
+单场比赛	Single Race
+短赛季 · 第 {0} / 3 场	Short Series · Race {0} / 3
+   › 切换短赛季	   › Switch to series
+   › 切换单场	   › Switch to single race
+湿地 · 抓地降低	Wet track · Less grip
+资金  {0}	Funds  {0}
+默认换装  ›  	Default package  ›\s\s
+备选换装  ›  	Alternate package  ›\s\s
+当前换装   	Current package\s\s\s
+ · 已锁定	 · Locked
+长按复位	Hold to reset
+本圈 	Lap\s
+燃油 	Fuel\s
+{0} 继续结算	{0} to resume results
+Q 返回大厅	Q for lobby
+已完赛	Finished
+需要复位	Reset needed
+车身正常	Car OK
+北	N
+东	E
+南	S
+西	W
+方向 	Heading\s
+继续	Resume
+GO 后自动加速，长按 S 刹停后倒车	Auto-accelerates at GO. Hold S to brake, then reverse.
+W 加速，长按 S 刹停后倒车	W to accelerate. Hold S to brake, then reverse.
+静音	Muted
+设置已保存	Settings saved
+对手 {0}	Opponent {0}
+Alder · 高速追逐	Alder · High-Speed Chase
+Alder · 湿地争位	Alder · Wet Battle
+当前无法购买	Purchase unavailable
+本次商店已购买	Purchase already used for this shop
+此配件不在本次报价中	This part is not offered in this shop
+本轮已装备同名配件	This part is already equipped this series
+先点选要替换的槽位	Choose a slot to replace first
+资金不足	Not enough funds
+已替换，回收 {0}	Replaced · Trade-in {0}
+当前无法使用大厅金币购买	Lobby coin purchases are unavailable now
+请选择要替换的槽位	Choose a slot to replace
+金币不足	Not enough coins
+已装配{0}，下一轮生效	Equipped {0} for the next series
+ 金币	 coins
+ 钻石	 gems
+短赛季 · 第 {0} / {1} 场	Short Series · Race {0} / {1}
+第 <color=#FFCC32>{0}</color> 名	P<color=#FFCC32>{0}</color>
+未完赛	DNF
+持平	No change
+本轮商店已关闭	Series shop is closed
+距离刷新  	Resets in\s\s
+本轮已进行 {0}/3 场	Series races: {0}/3
+本轮已结算	Series complete
+领取 	Claim\s
+已领取	Claimed
+单场比赛已结算	Single race complete
+    ·    种子 {0}    ·    Shift + 重新开始可重玩	    ·    Seed {0}    ·    Shift + Restart to replay
+{0} 分	{0} pts
+✓  已解锁	✓  Unlocked
+完赛 {0}/{1}	Races finished {0}/{1}
+{0} / {1} 场	{0} / {1} races
+方向摇杆	Steering stick
+左	L
+右	R
+切换左右键	Use buttons
+切换方向杆	Use stick
+碰撞减速	Impact
+氮气加速	Boost
+出弯	Corner exit
+出弯提速	Corner exit boost
+C 视角	C Camera
+入弯	Corner entry
+W 油门  A/D 转向  S 刹车漂移 / 停稳后倒车  空格 氮气  长按 R 复位  自动油门 {0} (T / Start)	W Throttle  A/D Steer  S Brake/Drift/Reverse  Space Boost  Hold R Reset  Auto throttle {0} (T / Start)
+抓地 +15%	Grip +15%
+氮气速度加成 30% → 40%	Nitro speed bonus 30% → 40%
+受到的碰撞推力 −30%	Incoming impact −30%
+极速 −5%	Top speed −5%
+氮气持续时间 −20%	Nitro duration −20%
+加速 −8%	Acceleration −8%
+维修区占用 · 已预约 · E 取消	Pit lane busy · Requested · E to cancel
+维修区占用 · E 预约	Pit lane busy · E to request
+刹车 / 长按倒车	Brake / hold to reverse
+切换自动油门	Toggle auto throttle
+暂停 / 继续	Pause / resume
+切换镜头	Switch camera
+预约 / 进站	Request / enter pit
+暂停时返回大厅	Return to lobby while paused
+长按 R	Hold R
+复位	Reset
+进站	Pit
+自动油门 {0}	Auto throttle {0}
+惯性漂移	Inertia drift
+惯性漂移：干地手动油门，105 km/h 起，转向时短松 W 后再按住	Inertia drift: on dry roads with manual throttle, turn at 105 km/h or above, then briefly release and reapply W.
+点 S / 再按 W	Tap S / W×2
+车况	Condition
+轮胎	Tyres
+燃油	Fuel
+车身受损	Body damage
+轮胎磨损	Worn tyres
+低燃油	Low fuel
+维修进行中	Pit service in progress
+本场进站次数已用	Pit stop already used
+建议进站	Pit stop recommended
+赛车	CARS
+车手展示	PILOTS
+连续三场比赛	3 races · 1 series
+完成一场比赛	One race against AI
+展示用	SHOWCASE
+方程式	FORMULA
+印地赛车	INDY
+房车	STOCK CAR
+拉力	RALLY
+耐力	ENDURANCE
+越野	OFF-ROAD
+新秀	ROOKIE
+漂移车手	DRIFTER
+对抗型	BRUISER
+速度型	SPEEDSTER
+当前车辆	ACTIVE CAR
+车辆配件	CAR UPGRADES
+装配槽位	EQUIPMENT SLOTS
+上场奖金	RACE PRIZE
+技师	MECHANIC
+技师推荐	MECHANIC’S PICKS
+开始下一场	START NEXT RACE
+备赛	PREPARE TO RACE
+返回备赛	RETURN TO PREPARATION
+本场未上架	NOT OFFERED
+槽位一	SLOT 1
+槽位二	SLOT 2
+槽位三	SLOT 3
+车型图鉴	CARS
+车型 {0} 款	{0} CARS
+展示规格	SHOWCASE STATS
+传说	LEGENDARY
+稀有	RARE
+普通	COMMON
+史诗	EPIC
+我的赛车	MY CAR
+抓地力	GRIP
+耐久	TOUGHNESS
+拖动旋转车辆	Drag to rotate
+排行榜	RANKING
+排行榜示例数据	SAMPLE DATA
+每日登录	DAILY LOGIN
+每天登录领取奖励，第 7 天有大奖！	Log in daily. Day 7 is the grand prize!
+第 1 天	DAY 1
+第 2 天	DAY 2
+第 3 天	DAY 3
+第 4 天	DAY 4
+第 5 天	DAY 5
+第 6 天	DAY 6
+第 7 天	DAY 7
+大奖	GRAND PRIZE
+能量	ENERGY
+氮气道具	NITRO
+领取	CLAIM
+100,000 金币	100,000 COINS
++10 能量	+10 ENERGY
+{0} 金币	{0} COINS
++{0} 能量	+{0} ENERGY
+连续 · {0} 天	STREAK · {0} DAYS
+漏签一天，回到第 1 天	Miss a day and restart on Day 1
+本次奖励剩余 {0}	Claim within {0}
+本次奖励剩余 00:00:00	Claim within 00:00:00
+下次奖励 {0}	Next prize in {0}
+成就	ACHIEVEMENTS
+全部	ALL
+竞速	RACING
+车队	TEAM
+世界	WORLD
+达成	DONE
+未开放	LOCKED
+前往	GO
+已达成 {0}/{1}	{0}/{1} DONE
+首场胜利	FIRST WIN
+赢得 1 场比赛	Win 1 race
+速度恶魔	SPEED DEMON
+赢得 25 场比赛	Win 25 races
+赛道冠军	CHAMPION
+赢得 100 场比赛	Win 100 races
+杆位大师	POLE MASTER
+从第一位发车并获胜 10 次	Win 10 races from pole
+干净一圈	CLEAN LAP
+无碰撞完成 1 圈	Finish a lap with no hits
+漂移之王	DRIFT KING
+累计漂移 5 公里	Drift 5 km in total
+氮气狂飙	NITRO RUSH
+成功使用氮气 200 次	Use nitro 200 times
+绝地反击	COMEBACK
+从最后一位发车并获胜	Win from last place
+新手车库	GARAGE STARTER
+拥有 3 辆赛车	Own 3 cars
+车库收藏家	FULL GARAGE
+拥有全部 6 辆赛车	Own all 6 cars
+引擎满级	MAX ENGINE
+将引擎升至 5 级	Get engine to level 5
+改装达人	TUNER
+购买 20 件改装配件	Buy 20 upgrades
+进站高手	PIT STOP PRO
+3 秒内完成一次停车维修	Complete pit service within 3 s
+车队成员	TEAM PLAYER
+加入一支车队	Join a team
+团队精神	TEAM SPIRIT
+赢得 20 场车队比赛	Win 20 team races
+最佳好友	BEST FRIENDS
+添加 10 位好友	Add 10 friends
+技师主管	CREW BOSS
+训练技师 15 次	Train your crew 15 times
+世界巡回赛	WORLD TOUR
+在全部 6 条赛道参赛	Race on all 6 tracks
+百万富翁	MILLIONAIRE
+累计获得 1,000,000 金币	Earn 1,000,000 coins
+排位英雄	RANKED HERO
+达到黄金联赛 2,000 分	Reach Gold league (2,000)
+资料 ›	PROFILE ›
+个人资料	PROFILE
+本地车手档案	LOCAL DRIVER PROFILE
+累计完赛	RACES FINISHED
+胜场	WINS
+登台次数	PODIUMS
+杆位获胜	POLE WINS
+最佳完赛名次	BEST FINISH
+点击赛车上的部件	TAP A PART ON THE CAR
+赛车部件	CAR PART
+引擎	ENGINE
+涡轮增压器	TURBO
+前翼	FRONT WING
+陈	CHEN
+妮娜	NINA
+德克斯	DEX
+罗莎	ROSA
+奥马尔	OMAR
+由纪	YUKI
+引擎主管	Engine chief
+燃油工程师	Fuel engineer
+涡轮技师	Turbo tech
+轮胎技师	Tire specialist
+制动技师	Brake tech
+空气动力工程师	Aero engineer
+引擎负责为直道加速提供动力。	The engine powers acceleration on straights.
+燃油状况会影响车辆的速度与操控。	Fuel condition affects speed and handling.
+在出弯后使用氮气加速。	Use nitro after corner exit.
+轮胎状态影响弯道抓地力。	Tire condition affects cornering grip.
+入弯前减速有助于控制车身。	Slow down before corner entry.
+前翼用于引导气流并提供下压力。	The front wing guides airflow and adds downforce.
+等车身摆正，再在直道上全油门。	Straighten the car before going full throttle.
+平稳驾驶，留意燃油状态。	Drive smoothly and watch your fuel.
+出弯再开氮气，别在弯心猛加速。	Use nitro after the turn, not at the apex.
+路肩会影响抓地，注意轮胎状态。	Watch your tire condition when riding curbs.
+先制动，再转向。	Brake first, then turn.
+入弯时留一点余量，出弯再加速。	Leave room on entry, then accelerate out.
+部件等级暂未开放	PART LEVELS NOT AVAILABLE
+车队暂未开放	TEAM LOCKED
+查看改装配件	VIEW UPGRADES
+部件技师	PART MECHANIC
+技师展示	CREW PREVIEW
+技师训练暂未开放	TRAINING LOCKED
+换车	CHANGE CAR
+前往商店	GO TO SHOP
+团队 · 好友 · 聊天 ›	Friends & Chat ›
+我的团队	MY TEAM
+好友 · 4 在线	FRIENDS · 4 ONLINE
+离线演示	OFFLINE PREVIEW
+队伍等级 7 · 5/20 成员 · 黄金联赛	LEVEL 7 · 5/20 MEMBERS · GOLD
+团队模式	TEAM MODE
+2 对 2	2 VS 2
+4 对 4	4 VS 4
+接力赛	RELAY
+两队各两人，总分高者获胜。	Two teams of 2. Total points win.
+两队各四人，总分高者获胜。	Two teams of 4. Total points win.
+四位车手各跑一圈，用时最短者获胜。	4 drivers, 1 lap each. Best total time wins.
+就绪	READY
+团队赛  ▶	TEAM RACE  ▶
+联机匹配暂未开放	ONLINE MATCHMAKING UNAVAILABLE
+每周团队目标	WEEKLY TEAM GOAL
+赢得 50 场团队赛 · 34/50	Win 50 team races · 34/50
+成员 · 5/20	MEMBERS · 5/20
+成员 · {0}/20	MEMBERS · {0}/20
+好友 · {0}	FRIENDS · {0}
++ 招募	+ RECRUIT
+搜索玩家名称或 ID…	Search player name or ID…
+未找到玩家	NO PLAYERS FOUND
+你	YOU
+在团队大厅	In team lobby
+比赛中	In a race
+在线	Online
+离线	Offline
+队长	LEADER
+副队长	CO-LEADER
+聊天	CHAT
+邀请	INVITE
+已模拟	TESTED
+暂无消息	NO MESSAGES
+加入我的比赛吗？	Join my race?
+漂亮的漂移！	Nice drift!
+准备好了！	Ready!
+输入本地测试消息…	Write a local test message…
+发送	SEND
+团队赛 5 分钟后开始，谁参加？	Team race in 5 min. Who is in?
+我换上新轮胎了！	Me! I have the new tires now.
+算我一个。摩纳哥？	Count me in. Monaco?
+是的，过隧道后再用氮气。	Yes, Monaco. Use nitro after the tunnel.
+上一场团队赛打得漂亮！	GG last race, team!
+待会儿想来一场单挑吗？	Hi! Want to race 1v1 later?
+好，团队赛结束后见。	Sure, after the team race.
+游戏设置	SETTINGS
+音频 · 驾驶 · 键位	AUDIO · DRIVING · CONTROLS
+音频	AUDIO
+音乐与音效独立调节	Adjust music and effects separately
+驾驶与资料	DRIVING & PROFILE
+设置会自动保存	Changes are saved automatically
+键盘操作速查	Keyboard reference
+提示：方向键可微调设置中的音量。	Tip: select a slider and use the arrow keys to adjust volume.
+音量恢复到 100%，关闭自动油门，语言恢复为英文。保留昵称。	Sets both volumes to 100%, turns off auto throttle and restores English. Your name stays the same.
+赛事积分榜	RACE
+圈速榜	POLE
+排位榜	RANKED
+赛事积分	RACE POINTS
+最佳圈速	BEST LAP
+奖杯	TROPHIES
+赛车列名	CAR
+玩家列名	PLAYER
+{0} 积分	{0} pts
+你 · {0}	YOU · {0}
+音乐	Music
+音效	Effects
+键盘控制	PC CONTROLS
+给油	Accelerate
+氮气键位	Nitro
+空格键	SPACE
+镜头	Camera
+进入维修区	Pit Entry
+选维修卡	Select Pit Card
+暂停比赛	Pause
+暂停时	While Paused
+发车后自动加速	Accelerates at GO
+默认玩家	Player
+选择赛道	CHOOSE TRACK
+竞速赛	RACE
+计时赛	POLE
+排位赛	RANKED
+森林环道	Forest circuit
+椭圆赛道	Oval
+高速椭圆赛道	Speedway oval
+山地拉力	Mountain rally
+耐力赛道	Endurance circuit
+沙漠越野	Desert off-road
+最佳 {0}	BEST {0}
+暂无圈速	NO LAP TIME
+短赛季 · 连续三场	Short series · three races
+单场赛 · 与电脑对手竞速	Single race · compete against bots
+这条赛道尚未开放	This track is not available yet
+计时模式尚未开放	Pole mode is not available yet
+排位模式尚未开放	Ranked mode is not available yet
+开跑！	GO!
+继续第 {0} / {1} 场	Continue race {0} / {1}
+配置本场赛车	Set up this race
+返回上页	Back
+新涂装	NEW PAINT
+车型 6 款	6 CARS
+连续 · 0 天	0-day streak
+自动油门 关	Auto off
+你 · 20:15	YOU · 20:15
+切换至 MyCar	Switch to MyCar
+切换至方程式赛车	Switch to Formula
+已满	Full
++1 需 {0} {1}	+1 for {0} {1}
+车损	Damage
+车胎	Tires
+极佳	Great
+良好	Good
+不佳	Bad
+危急	Critical
+满油	Full
+半箱	Half
+偏低	Low
+必须进站	PIT NOW!
+按 1 / 2 或点击选卡 · 剩余 {0} 圈	Press 1 / 2 or click a card · Laps left {0}
+必须进站 · 自动引导	Pit required · Auto entry
+加油	Refueling
+换胎	Changing tires
+修车	Repairing
+实时排名	Standings

@@ -1,0 +1,27 @@
+# Unity-generated directories and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Generated IDE files and local settings
+/.idea/
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+
+# Diagnostics and temporary backups
+*.log
+*.blend1
+.thumbnails/
+sysinfo.txt
+crashlytics-build.properties

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e88be5d26e4788b8e9eefa509622f4, type: 3}
+  m_Name: 05EfficiencyController
+  m_EditorClassIdentifier:
+  displayName: 节能控制器
+  price: 70
+  accelerationMultiplier: 1
+  topSpeedMultiplier: 1
+  massMultiplier: 1
+  impulseReduction: 0
+  mechanic: 3
+  description: 氮气持续时间延长 25%，氮气速度增益降低 5 个百分点。
+  gripMultiplier: 1

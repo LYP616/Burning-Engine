@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e88be5d26e4788b8e9eefa509622f4, type: 3}
+  m_Name: 04HeavyBumper
+  m_EditorClassIdentifier:
+  displayName: 重型保险杠
+  price: 60
+  accelerationMultiplier: 1
+  topSpeedMultiplier: 0.97
+  massMultiplier: 1
+  impulseReduction: 0.2
+  mechanic: 0
+  description: 受到的碰撞推力降低 20%，最高速度降低 3%。
+  gripMultiplier: 1

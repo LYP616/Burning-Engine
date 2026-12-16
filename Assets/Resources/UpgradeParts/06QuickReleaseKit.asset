@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e88be5d26e4788b8e9eefa509622f4, type: 3}
+  m_Name: 06QuickReleaseKit
+  m_EditorClassIdentifier:
+  displayName: 快拆套件
+  price: 50
+  accelerationMultiplier: 1
+  topSpeedMultiplier: 1
+  massMultiplier: 1
+  impulseReduction: 0
+  mechanic: 4
+  description: 停车施工缩短 1 秒，最低停留 0.5 秒。进出站引导时间保持原值。
+  gripMultiplier: 1

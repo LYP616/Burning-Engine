@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e88be5d26e4788b8e9eefa509622f4, type: 3}
+  m_Name: 02DriftGenerator
+  m_EditorClassIdentifier:
+  displayName: 漂移发电机
+  price: 80
+  accelerationMultiplier: 1
+  topSpeedMultiplier: 1
+  massMultiplier: 1
+  impulseReduction: 0
+  mechanic: 2
+  description: 连续漂移至少 0.6 秒并正常出弯，加速提高 15%，持续 1 秒。冷却 3 秒。
+  gripMultiplier: 1
